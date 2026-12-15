@@ -5,7 +5,6 @@ const { commonConfig } = require('./common');
 const config = Object.assign({}, commonConfig, {
   entry: [
     './src/aws-client.js',
-    './src/md5.js',
     './src/sprintf.js',
     './src/log.js',
     './src/util.js',

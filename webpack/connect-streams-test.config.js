@@ -5,7 +5,6 @@ const { commonConfig } = require('./common');
 // Test build config with istanbul instrumentation for coverage
 const config = Object.assign({}, commonConfig, {
   entry: [
-    './src/md5.js',
     './src/sprintf.js',
     './src/log.js',
     './src/util.js',

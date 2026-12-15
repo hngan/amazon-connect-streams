@@ -3,5 +3,4 @@
 # listed here so the gate covers it, even though the main .eslintignore skips it.
 src/aws-client.js
 src/lib/**
-src/md5.js
 src/sprintf.js

@@ -21,7 +21,6 @@
     "globalConnect": "writable",
     "lily": "writable",
     "log": "writable",
-    "md5": "writable",
     "QuickResponsesClient": "writable",
     "AWS": "readonly",
     "globalThis": "readonly"
